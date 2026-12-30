@@ -1,0 +1,22 @@
+/* TechTreasure Blog: cartoon theme */
+body {
+  background: #ffe45e;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  color: #222222;
+  max-width: 700px;
+  margin: 24px auto;
+}
+h1 { text-align: center; font-size: 38px; color: #d62839; }
+.bubble {
+  background: #ffffff;
+  border: 4px solid #222222;
+  border-radius: 26px;
+  box-shadow: 7px 7px 0 #222222;
+  padding: 6px 26px;
+  margin-bottom: 30px;
+}
+.pink { background: #ffd6e8; }
+h2 { font-size: 22px; }
+p { line-height: 1.6; }
+a { color: #1d4ed8; }
+.back { text-align: center; }
